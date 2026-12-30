@@ -1,0 +1,8 @@
+.venv/
+venv/
+olist.db
+__pycache__/
+calistir.bat
+*.zip
+data/raw/olist_geolocation_dataset.csv
+data/raw/olist_sellers_dataset.csv
