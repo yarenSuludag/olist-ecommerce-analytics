@@ -2,7 +2,7 @@
 
 **Student:** Yaren Suludag (499872)
 **Type:** University final individual project
-**Live app:** add your Streamlit Community Cloud link here
+**Live app:** https://yaren-olist-ecommerce-analytics.streamlit.app/
 
 To try the app, open **Create account**, choose a username and a password (8+ characters), then sign in.
 
