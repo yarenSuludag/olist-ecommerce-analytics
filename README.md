@@ -4,6 +4,8 @@
 **Type:** University final individual project
 **Live app:** https://yaren-olist-ecommerce-analytics.streamlit.app/
 
+**Source code:** https://github.com/yarenSuludag/olist-ecommerce-analytics
+
 To try the app, open **Create account**, choose a username and a password (8+ characters), then sign in.
 
 ## 1. Dataset
