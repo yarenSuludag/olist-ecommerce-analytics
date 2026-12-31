@@ -244,6 +244,16 @@ def eda(orders, items, data):
     table(pd.DataFrame(rows))
     st.caption("Outliers are kept, because expensive items and long delays can be real.")
     show(viz.plot_correlation, numbers)
+    
+    st.subheader("Matrix operations (NumPy)")
+    matrix = numbers.dropna().to_numpy(dtype=float)
+    if len(matrix) > 1:
+        std = matrix.std(axis=0, ddof=1)
+        std[std == 0] = 1
+        z = (matrix - matrix.mean(axis=0)) / std
+        corr = z.T @ z / (len(z) - 1)
+        st.dataframe(pd.DataFrame(corr, index=numbers.columns,
+                                  columns=numbers.columns).round(2))
     if st.checkbox("Show missing values of all raw tables"):
         table(quality_report())
 
